@@ -1,143 +1,170 @@
 {
   "pane1": [
     {
-      "title": "[속보] 北, 미사일 수 발 발사…靑, 긴급안보상황점검회의 개최",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=04185286645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "link": "https://n.news.naver.com/mnews/article/018/0006423619?sid=100",
+      "title": "[속보] 조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청",
+      "originallink": "https://www.viva100.com/article/20261210501205",
+      "link": "https://www.viva100.com/article/20261210501205",
+      "description": "조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) 조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청..."
+    },
+    {
+      "title": "[속보] 靑, 曺탄핵에 “헌재가 독립적 판단…정부, 민생·외교안보 전념...",
+      "originallink": "https://www.viva100.com/article/20261210501203",
+      "link": "https://www.viva100.com/article/20261210501203",
+      "description": "靑, 曺탄핵에 “헌재가 독립적 판단…정부, 민생·외교안보 전념”",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) 靑, 曺탄핵에 “헌재가 독립적 판단…정부, 민생·외교안보 전념”..."
+    },
+    {
+      "title": "[속보]서영교 법사위원장, 탄핵소추의결서 들고 헌재로 출발",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=04385366645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "link": "https://n.news.naver.com/mnews/article/018/0006423671?sid=102",
+      "description": "[속보] 서영교 법사위원장, 탄핵소추의결서 들고 헌재로 출발 조희대 대법원장 탄핵 가결. (사진=이데일리 DB)",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) [속보] 서영교 법사위원장, 탄핵소추의결서 들고 헌재로 출발 조희대 대법원장 탄핵 가결. (사진=이데일리 DB)..."
+    },
+    {
+      "title": "[속보] 靑 &quot;헌재가 독립적 판단…정부, 민생·외교 전념&quot;",
+      "originallink": "http://www.yonhapnewstv.co.kr/news/MYH20261210185804z0P",
+      "link": "https://n.news.naver.com/mnews/article/422/0000935043?sid=100",
+      "description": "지금 저희가 조금 전에 들어온 속보를 우선 전해드리면 오늘 조희대 대법원장 탄핵소추안이 국회에서 가결된... 이러한 청와대의 입장이 나왔다는 속보가 지금 들어와 있습니다. 이제 청와대는 헌법재판소에 공이 넘어갔다... ",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) 지금 저희가 조금 전에 들어온 속보를 우선 전해드리면 오늘 조희대 대법원장 탄핵소추안이 국회에서 가결된... 이러한 청와대의 입장이 나왔다는 속..."
+    },
+    {
+      "title": "[속보] 조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청",
+      "originallink": "https://www.hankyung.com/article/2026121029317",
+      "link": "https://n.news.naver.com/mnews/article/015/0005364463?sid=100",
+      "description": "조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) 조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청..."
+    },
+    {
+      "title": "[속보] 靑, 曺 탄핵안 가결에 “헌법기관 권한행사·헌법절차 존중”",
+      "originallink": "https://www.viva100.com/article/20261210501201",
+      "link": "https://www.viva100.com/article/20261210501201",
+      "description": "靑, 曺 탄핵안 가결에 “헌법기관 권한행사·헌법절차 존중”",
+      "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+      "formatted_date": "12월 10일, 18시 58분",
+      "ai_summary": "(원문) 靑, 曺 탄핵안 가결에 “헌법기관 권한행사·헌법절차 존중”..."
+    },
+    {
+      "title": "[속보] 靑, 曺 탄핵안 가결에 &quot;헌법기관 권한행사·헌법절차 존중&quot;",
+      "originallink": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321393",
+      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321393",
       "description": "",
-      "pubDate": "Thu, 10 Dec 2026 17:58:00 +0900",
-      "formatted_date": "12월 10일, 17시 58분",
+      "pubDate": "Thu, 10 Dec 2026 18:56:00 +0900",
+      "formatted_date": "12월 10일, 18시 56분",
       "ai_summary": "(원문) ..."
     },
     {
-      "title": "[속보] 조희대 대법원장 탄핵소추안 투표 종료…국힘 표결 불참",
-      "originallink": "https://www.hankyung.com/article/2026121028057",
-      "link": "https://n.news.naver.com/mnews/article/015/0005364404?sid=100",
-      "description": "조희대 대법원장 탄핵소추안 투표 종료…국힘 표결 불참",
-      "pubDate": "Thu, 10 Dec 2026 17:57:00 +0900",
-      "formatted_date": "12월 10일, 17시 57분",
-      "ai_summary": "(원문) 조희대 대법원장 탄핵소추안 투표 종료…국힘 표결 불참..."
+      "title": "[속보] 조희대 &quot;대법관 재제청, 청와대와 합의 안 돼 못 해&quot;",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3456535",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3456535",
+      "description": "조희대 &quot;대법관 재제청, 청와대와 합의 안 돼 못 해&quot;",
+      "pubDate": "Thu, 10 Dec 2026 18:56:00 +0900",
+      "formatted_date": "12월 10일, 18시 56분",
+      "ai_summary": "(원문) 조희대 &quot;대법관 재제청, 청와대와 합의 안 돼 못 해&quot;..."
     },
     {
-      "title": "[속보] 합참 &quot;北, 단거리탄도미사일 수 발 발사…900㎞ 비행&quot;",
-      "originallink": "https://www.news1.kr/diplomacy/defense-diplomacy/6383135",
-      "link": "https://n.news.naver.com/mnews/article/421/0009338760?sid=100",
+      "title": "[속보] 조희대 원장, 탄핵 소추의결서 송달 전 대법원서 퇴청",
+      "originallink": "https://www.yna.co.kr/view/AKR20261210191200004?input=1195m",
+      "link": "https://n.news.naver.com/mnews/article/001/0016492675?sid=102",
       "description": "",
-      "pubDate": "Thu, 10 Dec 2026 17:57:00 +0900",
-      "formatted_date": "12월 10일, 17시 57분",
+      "pubDate": "Thu, 10 Dec 2026 18:55:00 +0900",
+      "formatted_date": "12월 10일, 18시 55분",
       "ai_summary": "(원문) ..."
     },
     {
-      "title": "[속보] 軍 &quot;北 발사 탄도미사일, 900㎞ 이상 비행…정밀분석중&quot;",
-      "originallink": "https://www.yna.co.kr/view/AKR20261210182700504?input=1195m",
-      "link": "https://n.news.naver.com/mnews/article/001/0016492475?sid=100",
-      "description": "",
-      "pubDate": "Thu, 10 Dec 2026 17:57:00 +0900",
-      "formatted_date": "12월 10일, 17시 57분",
-      "ai_summary": "(원문) ..."
+      "title": "[속보] 청와대 &quot;헌재가 독립적 판단…정부, 민생·외교안보 전념&quot;",
+      "originallink": "https://www.busan.com/view/busan/view.php?code=2026121018494373056",
+      "link": "https://n.news.naver.com/mnews/article/082/0001411344?sid=100",
+      "description": "국회 본회의에서 여당인 더불어민주당 주도로 조희대 대법원장에 대한 탄핵소추안이 통과된 가운데 청와대는 &quot;헌법기관의 고유한 권한 행사와 헌법적 절차를 존중한다&quot;는 입장을 밝혔다. 청와대 김성완 대변인은 10일 오후... ",
+      "pubDate": "Thu, 10 Dec 2026 18:55:00 +0900",
+      "formatted_date": "12월 10일, 18시 55분",
+      "ai_summary": "(원문) 국회 본회의에서 여당인 더불어민주당 주도로 조희대 대법원장에 대한 탄핵소추안이 통과된 가운데 청와대는 &quot;헌법기관의 고유한 권한 행사와 ..."
     },
     {
-      "title": "[속보]‘조희대 탄핵소추안’ 무기명투표 돌입",
-      "originallink": "https://www.munhwa.com/article/11637838?ref=naver",
-      "link": "https://n.news.naver.com/mnews/article/021/0002839189?sid=100",
-      "description": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의에 상정, 무기명 투표에 들어갔다. 더불어민주당과 조국혁신당 등 범여권 4개 정당이 탄핵안을 발의해 본회의에 보고한 지 하루 만이다. 무기명 투표에서... ",
-      "pubDate": "Thu, 10 Dec 2026 17:56:00 +0900",
-      "formatted_date": "12월 10일, 17시 56분",
-      "ai_summary": "(원문) 조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의에 상정, 무기명 투표에 들어갔다. 더불어민주당과 조국혁신당 등 범여권 4개 정당이 탄핵안..."
+      "title": "교보증권 &quot;국내 채권시장 강보합&quot;…워시 완화 발언에 美국채 강세 연동",
+      "originallink": "https://www.asiatime.co.kr/article/20261210500426",
+      "link": "https://www.asiatime.co.kr/article/20261210500426",
+      "description": "3분기 GDP 성장률은 3.5%로 속보치(3.4%)와 시장 예상치를 웃돌았다. 전기대비로도 1.1%를 기록해 속보치와 시장 예상치(1.0%)를 넘어섰다. 다만 부문별 온도 차는 컸다. 전기대비 민간소비는 -0.2%로 4년6개월 만에 가장... ",
+      "pubDate": "Thu, 10 Dec 2026 18:54:00 +0900",
+      "formatted_date": "12월 10일, 18시 54분",
+      "ai_summary": "(원문) 3분기 GDP 성장률은 3.5%로 속보치(3.4%)와 시장 예상치를 웃돌았다. 전기대비로도 1.1%를 기록해 속보치와 시장 예상치(1.0%)를 ..."
     },
     {
-      "title": "[속보] 조희대 대법원장 탄핵소추안 투표 종료…국힘 표결 불참",
-      "originallink": "https://www.yna.co.kr/view/AKR20261210182300001?input=1195m",
-      "link": "https://n.news.naver.com/mnews/article/001/0016492470?sid=100",
-      "description": "",
-      "pubDate": "Thu, 10 Dec 2026 17:56:00 +0900",
-      "formatted_date": "12월 10일, 17시 56분",
-      "ai_summary": "(원문) ..."
+      "title": "[속보] 靑, 조희대 탄핵안 가결에 &quot;헌법기관 권한 존중...민생경제 전념...",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000352071?division=NAVER",
+      "link": "https://n.news.naver.com/mnews/article/374/0000548745?sid=101",
+      "description": "靑, 조희대 탄핵안 가결에 &quot;헌법기관 권한 존중...민생경제 전념&quot;",
+      "pubDate": "Thu, 10 Dec 2026 18:53:00 +0900",
+      "formatted_date": "12월 10일, 18시 53분",
+      "ai_summary": "(원문) 靑, 조희대 탄핵안 가결에 &quot;헌법기관 권한 존중...민생경제 전념&quot;..."
     },
     {
-      "title": "[속보]조희대 탄핵소추안 표결 완료…의결 초읽기",
-      "originallink": "https://biz.heraldcorp.com/article/10965992?ref=naver",
-      "link": "https://n.news.naver.com/mnews/article/016/0002735460?sid=100",
-      "description": "조희대 대법원장 탄핵소추안이 10일 오후 본회의에 상정돼 표결이 완료됐다.",
-      "pubDate": "Thu, 10 Dec 2026 17:56:00 +0900",
-      "formatted_date": "12월 10일, 17시 56분",
-      "ai_summary": "(원문) 조희대 대법원장 탄핵소추안이 10일 오후 본회의에 상정돼 표결이 완료됐다...."
+      "title": "[속보] '조희대 &quot;선거법 위반·내란 재판 절차 하자…사실 아냐&quot;",
+      "originallink": "https://news.tf.co.kr/read/life/2399768.htm",
+      "link": "https://n.news.naver.com/mnews/article/629/0000560655?sid=102",
+      "description": "조희대 대법원장이 10일 서울 서초구 대법원 청사에서 &quot;공직선거법 위반 사건에서 재판을 이례적으로 운영하고 내란 사건 재판에 절차상 하자가 있다는 사유는 모두 사실이 아니다&quot;라고 밝혔다.",
+      "pubDate": "Thu, 10 Dec 2026 18:51:00 +0900",
+      "formatted_date": "12월 10일, 18시 51분",
+      "ai_summary": "(원문) 조희대 대법원장이 10일 서울 서초구 대법원 청사에서 &quot;공직선거법 위반 사건에서 재판을 이례적으로 운영하고 내란 사건 재판에 절차상 하..."
     },
     {
-      "title": "[속보] 경주 안강 두류 매립장 심의 통과…경주시장 최종 결정 남아",
-      "originallink": "https://www.yeongnam.com/web/view.php?key=20261210028096136",
-      "link": "https://www.yeongnam.com/web/view.php?key=20261210028096136",
-      "description": "경주 안강읍 두류공단 산업폐기물 매립장 조성사업에 대한 경주시 도시계획위원회 재심의가 열린 10일 오후 1시 경주시청 앞에서 반대 주민 200여 명(경찰 추산)이 빗속에 우비를 입고 집회를 벌이고 있다. 주민들은... ",
-      "pubDate": "Thu, 10 Dec 2026 17:54:00 +0900",
-      "formatted_date": "12월 10일, 17시 54분",
-      "ai_summary": "(원문) 경주 안강읍 두류공단 산업폐기물 매립장 조성사업에 대한 경주시 도시계획위원회 재심의가 열린 10일 오후 1시 경주시청 앞에서 반대 주민 200여..."
+      "title": "[속보] 조희대 대법원장 &quot;탄핵소추 사유 부당…심판 절차서 상세히 밝히...",
+      "originallink": "http://www.lec.co.kr/news/articleView.html?idxno=753183",
+      "link": "http://www.lec.co.kr/news/articleView.html?idxno=753183",
+      "description": "탄핵안 가결 직후 대국민 입장 발표…&quot;사법부 기능 차질·재판 독립 위축 우려&quot; 유감 표명 조희대 대법원장이 10일 국회의 탄핵소추안 가결 직후 대국민 입장을 발표하고 &quot;탄핵소추로 적시된 내용은 부당하다&quot;며 &quot;앞으로... ",
+      "pubDate": "Thu, 10 Dec 2026 18:50:00 +0900",
+      "formatted_date": "12월 10일, 18시 50분",
+      "ai_summary": "(원문) 탄핵안 가결 직후 대국민 입장 발표…&quot;사법부 기능 차질·재판 독립 위축 우려&quot; 유감 표명 조희대 대법원장이 10일 국회의 탄핵..."
     },
     {
-      "title": "[속보]국회, 조희대 대법원장 탄핵안 투표 종료…개표 시작",
-      "originallink": "https://www.newsis.com/view/NISX20261210_0003904340",
-      "link": "https://n.news.naver.com/mnews/article/003/0014376485?sid=100",
-      "description": "후속기사가 이어집니다",
-      "pubDate": "Thu, 10 Dec 2026 17:54:00 +0900",
-      "formatted_date": "12월 10일, 17시 54분",
-      "ai_summary": "(원문) 후속기사가 이어집니다..."
-    },
-    {
-      "title": "[속보] 국회, 조희대 탄핵안 무기명 표결 종료…개표 시작",
-      "originallink": "https://www.news1.kr/politics/assembly/6383128",
-      "link": "https://n.news.naver.com/mnews/article/421/0009338752?sid=100",
-      "description": "",
-      "pubDate": "Thu, 10 Dec 2026 17:54:00 +0900",
-      "formatted_date": "12월 10일, 17시 54분",
-      "ai_summary": "(원문) ..."
-    },
-    {
-      "title": "[속보] '조희대 탄핵' 표결 본회의 개의…'무기명 투표' 과반 찬성땐 통...",
-      "originallink": "https://economist.co.kr/article/view/ecn202612100054",
-      "link": "https://n.news.naver.com/mnews/article/243/0000107027?sid=101",
-      "description": "'조희대 탄핵' 표결 본회의 개의…'무기명 투표' 과반 찬성땐 통과",
-      "pubDate": "Thu, 10 Dec 2026 17:51:00 +0900",
-      "formatted_date": "12월 10일, 17시 51분",
-      "ai_summary": "(원문) '조희대 탄핵' 표결 본회의 개의…'무기명 투표' 과반 찬성땐 통과..."
-    },
-    {
-      "title": "[속보] 롯데케미칼·한화솔루션·DL케미칼, 여수 석화 통합법인 추진",
-      "originallink": "http://www.inews24.com/view/2036214",
-      "link": "https://n.news.naver.com/mnews/article/031/0001083048?sid=101",
-      "description": "롯데케미칼·한화솔루션·DL케미칼, 여수 석화 통합 총괄계약 결의…통합 여천NCC 3분의 1씩 공동경영",
-      "pubDate": "Thu, 10 Dec 2026 17:49:00 +0900",
-      "formatted_date": "12월 10일, 17시 49분",
-      "ai_summary": "(원문) 롯데케미칼·한화솔루션·DL케미칼, 여수 석화 통합 총괄계약 결의…통합 여천NCC 3분의 1씩 공동경영..."
-    },
-    {
-      "title": "[속보]‘조희대 탄핵소추안’ 무기명투표 돌입…오후 6시 30분 전후 개표",
-      "originallink": "https://weekly.khan.co.kr/article/202612101746001",
-      "link": "https://n.news.naver.com/mnews/article/033/0000053952?sid=100",
-      "description": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의에 상정됐다. 여야 의원들은 무기명 투표에 들어갔다. 더불어민주당과 조국혁신당 등 범여권 4개 정당이 탄핵안을 발의해 본회의에 보고한 지 하루 만이다. 투표는... ",
-      "pubDate": "Thu, 10 Dec 2026 17:46:00 +0900",
-      "formatted_date": "12월 10일, 17시 46분",
-      "ai_summary": "(원문) 조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의에 상정됐다. 여야 의원들은 무기명 투표에 들어갔다. 더불어민주당과 조국혁신당 등 범여권 ..."
-    },
-    {
-      "title": "속보＝포항시, 외국어 교통안내 오류 수정…공항·버스 정보 현행화",
-      "originallink": "https://www.dkilbo.com/news/articleView.html?idxno=564023",
-      "link": "https://www.dkilbo.com/news/articleView.html?idxno=564023",
-      "description": "윤재원 기자 속보=본지가 보도한 포항시 외국어 누리집 교통정보 오류 문제&lt;2026년 11월 12일 4면 보도&gt;와 관련해 포항시가 교통정보 수정 작업을 완료한 것으로 확인됐다. 10일 포항시 영어·중국어·일본어·러시아어... ",
-      "pubDate": "Thu, 10 Dec 2026 17:46:00 +0900",
-      "formatted_date": "12월 10일, 17시 46분",
-      "ai_summary": "(원문) 윤재원 기자 속보=본지가 보도한 포항시 외국어 누리집 교통정보 오류 문제&lt;2026년 11월 12일 4면 보도&gt;와 관련해 포항시가 교통..."
-    },
-    {
-      "title": "[속보] 한화솔루션, 롯데케미칼·DL케미칼과 석유화학 통합법인 추진…...",
-      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=635240",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635240",
-      "description": "한화솔루션 로고. 한화솔루션이 공동사업재편계획에 따른 총괄계약 및 주주간계약 체결을 결정했다고 10일 공시했다. 한화솔루션은 이날 이사회를 열고 롯데케미칼, DL케미칼, 여천NCC와 총괄계약을, 롯데케미칼 및... ",
-      "pubDate": "Thu, 10 Dec 2026 17:44:00 +0900",
-      "formatted_date": "12월 10일, 17시 44분",
-      "ai_summary": "(원문) 한화솔루션 로고. 한화솔루션이 공동사업재편계획에 따른 총괄계약 및 주주간계약 체결을 결정했다고 10일 공시했다. 한화솔루션은 이날 이사회를 열고..."
+      "title": "[속보] 삼권분립 허문 광기의 탄핵열차…헌정사 첫 대법원장 권한정지",
+      "originallink": "https://www.kmib.co.kr/article/20261210501763",
+      "link": "https://n.news.naver.com/mnews/article/005/0001890526?sid=100",
+      "description": "대한민국 헌정사상 처음으로 대법원장에 대한 탄핵소추안이 가결됐다. 국회의 탄핵소추로 사법부 수장의 권한 행사가 정지되는 것도 헌정사 최초다. 사법부 독립을 훼손해 삼권분립의 근간을 허문다는 우려에도... ",
+      "pubDate": "Thu, 10 Dec 2026 18:50:00 +0900",
+      "formatted_date": "12월 10일, 18시 50분",
+      "ai_summary": "(원문) 대한민국 헌정사상 처음으로 대법원장에 대한 탄핵소추안이 가결됐다. 국회의 탄핵소추로 사법부 수장의 권한 행사가 정지되는 것도 헌정사 최초다. 사..."
     }
   ],
   "pane2": {
     "산업부": [
+      {
+        "title": "산업부·코트라, 일본 반도체 소부장 기업 대상 투자설명회...전남광주...",
+        "originallink": "http://www.econonews.co.kr/news/articleView.html?idxno=448485",
+        "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448485",
+        "description": "산업부에 따르면 일본 반도체 소재·부품·장비 기업 관계자 등 150여 명이 참석한 행사에서는 한국의... 이한철 산업부 투자정책관은 &quot;반도체 분야에서 양국 투자 협력 성공 사례가 계속해서 나올 수 있도록 우호적인... ",
+        "pubDate": "Thu, 10 Dec 2026 18:46:00 +0900",
+        "formatted_date": "12월 10일, 18시 46분",
+        "ai_summary": "(원문) 산업부에 따르면 일본 반도체 소재·부품·장비 기업 관계자 등 150여 명이 참석한 행사에서는 한국의... 이한철 산업부 투자정책관은 &quot;..."
+      },
+      {
+        "title": "[부고]남주현(뉴시스 산업부 기자)씨 빙부상",
+        "originallink": "https://www.sidae.com/article/2026121017022043426",
+        "link": "https://n.news.naver.com/mnews/article/417/0001167528?sid=102",
+        "description": "△이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원... ",
+        "pubDate": "Thu, 10 Dec 2026 18:23:00 +0900",
+        "formatted_date": "12월 10일, 18시 23분",
+        "ai_summary": "(원문) △이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 ..."
+      },
+      {
+        "title": "[부고] 남주현(뉴시스 산업부 기자)씨 빙부상",
+        "originallink": "https://www.sedaily.com/article/20125357?ref=naver",
+        "link": "https://n.news.naver.com/mnews/article/011/0004691654?sid=101",
+        "description": "▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·이경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상=10일, 대구가톨릭대학교병원... ",
+        "pubDate": "Thu, 10 Dec 2026 18:02:00 +0900",
+        "formatted_date": "12월 10일, 18시 02분",
+        "ai_summary": "(원문) ▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·이경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스..."
+      },
       {
         "title": "[부고] 남주현(뉴시스 산업부 기자)씨 빙부상",
         "originallink": "https://www.ajunews.com/view/20261210174633137",
@@ -175,15 +202,6 @@
         "ai_summary": "(원문) 뉴스토마토 = 이명신 기자 | △이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지..."
       },
       {
-        "title": "[부고] 남주현(뉴시스 산업부 기자)씨 빙부상",
-        "originallink": "https://www.dt.co.kr/article/12100082?ref=naver",
-        "link": "https://n.news.naver.com/mnews/article/029/0003063951?sid=102",
-        "description": "△이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원... ",
-        "pubDate": "Thu, 10 Dec 2026 17:28:00 +0900",
-        "formatted_date": "12월 10일, 17시 28분",
-        "ai_summary": "(원문) △이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 ..."
-      },
-      {
         "title": "[부음] 남주현 뉴시스 산업부 팀장 빙부상",
         "originallink": "https://zdnet.co.kr/view/?no=20261210172719",
         "link": "https://n.news.naver.com/mnews/article/092/0002449107?sid=102",
@@ -193,6 +211,15 @@
         "ai_summary": "(원문) ▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 ..."
       },
       {
+        "title": "[부고] 남주현(뉴시스 산업부 기자)씨 빙부상",
+        "originallink": "https://www.dt.co.kr/article/12100082?ref=naver",
+        "link": "https://n.news.naver.com/mnews/article/029/0003063951?sid=102",
+        "description": "△이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원... ",
+        "pubDate": "Thu, 10 Dec 2026 17:28:00 +0900",
+        "formatted_date": "12월 10일, 17시 28분",
+        "ai_summary": "(원문) △이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 ..."
+      },
+      {
         "title": "국산 AI 반도체, 공공기관 100곳 도입 추진…산업부 19개 기관부터",
         "originallink": "https://www.jemin.com/news/articleView.html?idxno=851120",
         "link": "https://www.jemin.com/news/articleView.html?idxno=851120",
@@ -200,33 +227,6 @@
         "pubDate": "Thu, 10 Dec 2026 17:26:00 +0900",
         "formatted_date": "12월 10일, 17시 26분",
         "ai_summary": "(원문) 산업부 산하 공공기관 19곳이 선도 구매에 나서고, 전문생산기술연구소 17곳도 초기 참여 기관에 포함됐다. 정부는 AI 데이터센터와 사람 형태 ..."
-      },
-      {
-        "title": "[부고] 남주현(뉴시스 산업부 기자)씨 빙부상",
-        "originallink": "https://www.news1.kr/industry/general-industry/6383048",
-        "link": "https://n.news.naver.com/mnews/article/421/0009338680?sid=102",
-        "description": "■이봉희 씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원 장례식장... ",
-        "pubDate": "Thu, 10 Dec 2026 17:24:00 +0900",
-        "formatted_date": "12월 10일, 17시 24분",
-        "ai_summary": "(원문) ■이봉희 씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스..."
-      },
-      {
-        "title": "[부고]남주현 뉴시스 산업부 기자 빙부상",
-        "originallink": "https://www.mt.co.kr/society/2026/12/10/2026121017152850793",
-        "link": "https://n.news.naver.com/mnews/article/008/0005453767?sid=102",
-        "description": "■이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원... ",
-        "pubDate": "Thu, 10 Dec 2026 17:16:00 +0900",
-        "formatted_date": "12월 10일, 17시 16분",
-        "ai_summary": "(원문) ■이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 ..."
-      },
-      {
-        "title": "[부음] 남주현(뉴시스 산업부 팀장)씨 빙부상",
-        "originallink": "https://biz.chosun.com/notice/obituary/2026/12/10/EPJGBT7URZF3FN6CI2KWJHBQYA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "link": "https://n.news.naver.com/mnews/article/366/0001210861?sid=102",
-        "description": "▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현(뉴시스 산업부 팀장)씨 빙부상 - 일시: 10일 - 빈소: 대구가톨릭대병원... ",
-        "pubDate": "Thu, 10 Dec 2026 17:14:00 +0900",
-        "formatted_date": "12월 10일, 17시 14분",
-        "ai_summary": "(원문) ▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현(뉴시스 산..."
       }
     ],
     "KIAT": [
@@ -323,6 +323,15 @@
     ],
     "기후부": [
       {
+        "title": "기후부, 소규모 태양광 전력망 접속 규제 면제 검토…햇빛소득마을 더 ...",
+        "originallink": "https://www.ekn.kr/web/view.php?key=20261210024351667",
+        "link": "https://www.ekn.kr/web/view.php?key=20261210024351667",
+        "description": "기후부는 내년 1월부터 재생에너지공급의무화제도(RPS) 개편과 연계해 장기 고정가격계약 입찰평가 순으로... 기후부와 한전은 햇빛소득마을 등 법적 우선접속 대상에 전력망 용량을 먼저 배분한 뒤 나머지 용량을 일반... ",
+        "pubDate": "Thu, 10 Dec 2026 18:20:00 +0900",
+        "formatted_date": "12월 10일, 18시 20분",
+        "ai_summary": "(원문) 기후부는 내년 1월부터 재생에너지공급의무화제도(RPS) 개편과 연계해 장기 고정가격계약 입찰평가 순으로... 기후부와 한전은 햇빛소득마을 등 법..."
+      },
+      {
         "title": "&quot;커피찌꺼기도 자원&quot;…강원랜드, 2년 연속 기후부 장관상",
         "originallink": "https://www.newsis.com/view/NISX20261210_0003904322",
         "link": "https://n.news.naver.com/mnews/article/003/0014376469?sid=102",
@@ -402,15 +411,6 @@
         "pubDate": "Thu, 10 Dec 2026 00:46:00 +0900",
         "formatted_date": "12월 10일, 00시 46분",
         "ai_summary": "(원문) 높아지면 생수·음료 업체의 포장재 비용이 늘어 소비자 가격에 전가될 수 있다는 것이다. 기후부 측은 “자원 순환 기업들의 생태계나 기업의 이윤 ..."
-      },
-      {
-        "title": "김상욱 울산시장, 기후부 장관에 지역 현안 5건 건의",
-        "originallink": "http://www.ujeil.com/news/articleView.html?idxno=396736",
-        "link": "http://www.ujeil.com/news/articleView.html?idxno=396736",
-        "description": "정부의 공공기관 2차 이전 발표 시기가 다가옴에 따라 기후부 소관 공공기관 2곳의 울산유치 건의가 직접적으로 전달됐다. 한국에너지기술평가원은 에너지산업이 집적된 울산과 시너지 효과를 거둘 수 있는 기관이다. 김... ",
-        "pubDate": "Wed, 09 Dec 2026 22:16:00 +0900",
-        "formatted_date": "12월 09일, 22시 16분",
-        "ai_summary": "(원문) 정부의 공공기관 2차 이전 발표 시기가 다가옴에 따라 기후부 소관 공공기관 2곳의 울산유치 건의가 직접적으로 전달됐다. 한국에너지기술평가원은 에..."
       }
     ],
     "산업혁신기반구축": []
@@ -483,6 +483,69 @@
     ],
     "트럼프": [
       {
+        "title": "李대통령, G20정상회의서 트럼프 만난다",
+        "originallink": "https://www.fnnews.com/news/202612101821450645",
+        "link": "https://n.news.naver.com/mnews/article/014/0005617535?sid=100",
+        "description": "이에 따라 이 대통령과 도널드 트럼프 미국 대통령의 양자회담과 골프회동 성사 여부에 관심이 쏠리고 있다.... 정상회의 첫날에는 트럼프 대통령 및 참석 정상들과의 기념촬영을 시작으로 공식 일정에 들어간다.... ",
+        "pubDate": "Thu, 10 Dec 2026 18:23:00 +0900",
+        "formatted_date": "12월 10일, 18시 23분",
+        "ai_summary": "(원문) 이에 따라 이 대통령과 도널드 트럼프 미국 대통령의 양자회담과 골프회동 성사 여부에 관심이 쏠리고 있다.... 정상회의 첫날에는 트럼프 대통령 ..."
+      },
+      {
+        "title": "李대통령, 13일부터 美 G20 순방…트럼프 주최 만찬·한미회담 주목",
+        "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=888859",
+        "link": "https://www.gokorea.kr/news/articleView.html?idxno=888859",
+        "description": "14일 G20 제1세션에서 '성장 및 규제완화'를 주제로 발언한 뒤 저녁에는 도널드 트럼프 미국 대통령이 주최하는 리셉션과 만찬에 참석해 각국 정상과 교류한다. 15일에는 '에너지 풍요'를 주제로 한 2세션과 혁신을... ",
+        "pubDate": "Thu, 10 Dec 2026 18:16:00 +0900",
+        "formatted_date": "12월 10일, 18시 16분",
+        "ai_summary": "(원문) 14일 G20 제1세션에서 '성장 및 규제완화'를 주제로 발언한 뒤 저녁에는 도널드 트럼프 미국 대통령이 주최하는 리셉션과 만찬에 참석해 각국 ..."
+      },
+      {
+        "title": "[글로벌 오피니언 리더] 루비오 美국무, 트럼프 비판한 젤렌스키에 “감...",
+        "originallink": "https://www.dt.co.kr/article/12100097?ref=naver",
+        "link": "https://n.news.naver.com/mnews/article/029/0003063966?sid=110",
+        "description": "마코 루비오(사진) 미국 국무부 장관이 9일(현지시간) 러시아-우크라이나 전쟁 종식을 위한 도널드 트럼프... 앞서 젤렌스키 대통령은 미 정치전문매체 폴리티코와의 인터뷰에서 트럼프 대통령이 러시아의 패배를 의미하는... ",
+        "pubDate": "Thu, 10 Dec 2026 18:10:00 +0900",
+        "formatted_date": "12월 10일, 18시 10분",
+        "ai_summary": "(원문) 마코 루비오(사진) 미국 국무부 장관이 9일(현지시간) 러시아-우크라이나 전쟁 종식을 위한 도널드 트럼프... 앞서 젤렌스키 대통령은 미 정치전..."
+      },
+      {
+        "title": "美 국민 71% &quot;트럼프의 젠슨 황 복귀 개입 부적절&quot;…CEO 복귀 지지는 14%...",
+        "originallink": "https://www.the-today.com/news/articleView.html?idxno=94901",
+        "link": "https://www.the-today.com/news/articleView.html?idxno=94901",
+        "description": "도널드 트럼프 대통령이 엔비디아 이사회에 젠슨 황 최고경영자(CEO)의 복귀를 독려한 것이 부적절하다고... 트럼프 대통령과 주요 기술기업 경영진은 지난달 황 CEO가 사임한 이후 그의 복귀를 적극적으로 지지했다.... ",
+        "pubDate": "Thu, 10 Dec 2026 18:10:00 +0900",
+        "formatted_date": "12월 10일, 18시 10분",
+        "ai_summary": "(원문) 도널드 트럼프 대통령이 엔비디아 이사회에 젠슨 황 최고경영자(CEO)의 복귀를 독려한 것이 부적절하다고... 트럼프 대통령과 주요 기술기업 경영..."
+      },
+      {
+        "title": "트럼프가 비판한 노벨평화상 필라이 &quot;국제형사재판소는 살아남을 것&quot;",
+        "originallink": "https://www.newsis.com/view/NISX20261210_0003904331",
+        "link": "https://n.news.naver.com/mnews/article/003/0014376561?sid=104",
+        "description": "도널드 트럼프 미국 행정부는 지난 10월 필라이의 수상이 발표된 지 몇 시간 만에 ICC에 추가 제재를 가했다. 트럼프 대통령은 자신이 상을 받을 자격이 있다며 필라이를 &quot;아무도 들어본 적 없는 유엔의 진보 인사&quot;라고... ",
+        "pubDate": "Thu, 10 Dec 2026 18:09:00 +0900",
+        "formatted_date": "12월 10일, 18시 09분",
+        "ai_summary": "(원문) 도널드 트럼프 미국 행정부는 지난 10월 필라이의 수상이 발표된 지 몇 시간 만에 ICC에 추가 제재를 가했다. 트럼프 대통령은 자신이 상을 받..."
+      },
+      {
+        "title": "트럼프, 이제 개별주식 못 사나…美 하원, 고위공직자 주식매수 금지법...",
+        "originallink": "https://www.sedaily.com/article/20125352?ref=naver",
+        "link": "https://n.news.naver.com/mnews/article/011/0004691651?sid=104",
+        "description": "도널드 트럼프 대통령의 엔비디아 투자 논란을 계기로 공직자의 주식거래 규제를 강화하려는 움직임이... 공직자 주식거래 문제가 또다시 정치권의 주요 쟁점으로 떠오른 배경에는 트럼프 대통령의 집권 2기 투자 활동을... ",
+        "pubDate": "Thu, 10 Dec 2026 18:01:00 +0900",
+        "formatted_date": "12월 10일, 18시 01분",
+        "ai_summary": "(원문) 도널드 트럼프 대통령의 엔비디아 투자 논란을 계기로 공직자의 주식거래 규제를 강화하려는 움직임이... 공직자 주식거래 문제가 또다시 정치권의 주..."
+      },
+      {
+        "title": "임웅순 &quot;트럼프 재임 중 북미 정상회담 조심스럽게 낙관&quot;",
+        "originallink": "https://www.mt.co.kr/politics/2026/12/10/2026121016454712032",
+        "link": "https://n.news.naver.com/mnews/article/008/0005453808?sid=100",
+        "description": "임웅순 외교부 장관 후보자가 &quot;도널드 트럼프 미국 대통령 재임 기간에 미북 정상회담이 개최되지 않을까... 임 후보자는 10일 국회 외교통일위원회 인사청문회에서 김정은 북한 국무위원장이 트럼프 대통령의 대화 제의를... ",
+        "pubDate": "Thu, 10 Dec 2026 18:00:00 +0900",
+        "formatted_date": "12월 10일, 18시 00분",
+        "ai_summary": "(원문) 임웅순 외교부 장관 후보자가 &quot;도널드 트럼프 미국 대통령 재임 기간에 미북 정상회담이 개최되지 않을까... 임 후보자는 10일 국회 외..."
+      },
+      {
         "title": "빌 캐시디 의원, 고별 연설서 &quot;트럼프 탄핵 찬성은 인생 최고의 투표&quot; 회...",
         "originallink": "https://www.g-enews.com/view.php?ud=20261210173948831720ae620e86_1",
         "link": "https://www.g-enews.com/view.php?ud=20261210173948831720ae620e86_1",
@@ -501,99 +564,108 @@
         "ai_summary": "(원문) 도널드 트럼프 미국 대통령과의 정상회담 성사 여부에 관심이 쏠린다. 송기호 국가안보실 제3차장은 10일... 이 대통령은 또 14일 트럼프 대통..."
       },
       {
-        "title": "트럼프가 지원 끊은 ‘북극보고서”…“툰드라 녹지 역대 최대”",
+        "title": "“북극 툰드라, 녹지 역대 최고치”…트럼프가 지원 끊은 보고서에 담겨",
         "originallink": "https://www.hani.co.kr/arti/science/science_general/1291444.html",
         "link": "https://n.news.naver.com/mnews/article/028/0002836303?sid=105",
         "description": "도널드 트럼프 행정부로부터 받던 지원이 사라진 뒤 처음 발간된 보고서로도 주목 받는다. 미국 해양대기청(NOAA)은 2006년부터 20여년간 북극 보고서에 재정 지원을 해으나, 기후변화를 부정하는 트럼프 정부가 들어선... ",
         "pubDate": "Thu, 10 Dec 2026 17:42:00 +0900",
         "formatted_date": "12월 10일, 17시 42분",
         "ai_summary": "(원문) 도널드 트럼프 행정부로부터 받던 지원이 사라진 뒤 처음 발간된 보고서로도 주목 받는다. 미국 해양대기청(NOAA)은 2006년부터 20여년간 북..."
-      },
-      {
-        "title": "젤렌스키 “트럼프 행정부, 우크라 승리 원치 않아”…루비오는 “배은...",
-        "originallink": "https://www.wikitree.co.kr/articles/1182211",
-        "link": "https://www.wikitree.co.kr/articles/1182211",
-        "description": "젤렌스키 우크라이나 대통령이 트럼프 미국 행정부가 우크라이나의 전쟁 승리를 바라지 않는다며... 트럼프 행정부가 우크라이나의 승리를 원한다고 보느냐는 질문에는 “말할 것도 없이 아니다”라고 답했다. 루비오... ",
-        "pubDate": "Thu, 10 Dec 2026 17:40:00 +0900",
-        "formatted_date": "12월 10일, 17시 40분",
-        "ai_summary": "(원문) 젤렌스키 우크라이나 대통령이 트럼프 미국 행정부가 우크라이나의 전쟁 승리를 바라지 않는다며... 트럼프 행정부가 우크라이나의 승리를 원한다고 보..."
-      },
-      {
-        "title": "李대통령 14일 방미 … 트럼프 초청 만찬 참석할듯",
-        "originallink": "https://www.mk.co.kr/article/12231293",
-        "link": "https://n.news.naver.com/mnews/article/009/0005776309?sid=100",
-        "description": "G20 참석차 북중미 순방외교 李·트럼프 정상회담 성사땐 핵잠·우라늄 농축 등 의제될듯 16일부터 페루 찾아... 3박4일간의 방미 기간 중 도널드 트럼프 미국 대통령과의 정상회담 개최 여부에 관심이 모인다. 송기호... ",
-        "pubDate": "Thu, 10 Dec 2026 17:40:00 +0900",
-        "formatted_date": "12월 10일, 17시 40분",
-        "ai_summary": "(원문) G20 참석차 북중미 순방외교 李·트럼프 정상회담 성사땐 핵잠·우라늄 농축 등 의제될듯 16일부터 페루 찾아... 3박4일간의 방미 기간 중 도..."
-      },
-      {
-        "title": "퇴임 앞둔 공화당 상원의원들, 트럼프 행정부에 쓴소리",
-        "originallink": "https://www.goodnews1.com/news/articleView.html?idxno=467313",
-        "link": "https://www.goodnews1.com/news/articleView.html?idxno=467313",
-        "description": "AP, 사진출처=연합뉴스) 퇴임을 앞둔 미국 공화당 상원의원들이 도널드 트럼프 행정부와 측근 인사를 향해... 관련한 트럼프 대통령의 내란 선동 혐의 탄핵 심판에서 찬성표를 던진 일을 자신의 인생에서 최고의... ",
-        "pubDate": "Thu, 10 Dec 2026 17:40:00 +0900",
-        "formatted_date": "12월 10일, 17시 40분",
-        "ai_summary": "(원문) AP, 사진출처=연합뉴스) 퇴임을 앞둔 미국 공화당 상원의원들이 도널드 트럼프 행정부와 측근 인사를 향해... 관련한 트럼프 대통령의 내란 선동..."
-      },
-      {
-        "title": "트럼프 즉각 맹비난…&quot;연준, 美 경제 망쳐&quot;",
-        "originallink": "https://www.mk.co.kr/article/12231247",
-        "link": "https://n.news.naver.com/mnews/article/009/0005776270?sid=101",
-        "description": "도널드 트럼프 대통령(사진)이 즉각 연준을 맹비난했다. 양측 간 충돌이 격화할 것이라는 우려가 나온다. 9일(현지시간) 트럼프 대통령은 트루스소셜을 통해 &quot;연준은 미국 역사상 가장 강해질 수 있는 경제를 죽이기 위해... ",
-        "pubDate": "Thu, 10 Dec 2026 17:37:00 +0900",
-        "formatted_date": "12월 10일, 17시 37분",
-        "ai_summary": "(원문) 도널드 트럼프 대통령(사진)이 즉각 연준을 맹비난했다. 양측 간 충돌이 격화할 것이라는 우려가 나온다. 9일(현지시간) 트럼프 대통령은 트루스소..."
-      },
-      {
-        "title": "트럼프 러브콜에도…북, 이틀 연속 '무력도발'",
-        "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1323784&inflow=N",
-        "link": "http://www.newstomato.com/ReadNews.aspx?no=1323784&inflow=N",
-        "description": "(사진=연합뉴스) 도널드 트럼프 미국 대통령의 잇단 러브콜에도 북한의 무력도발이 이틀째 이어졌습니다.... 트럼프 대통령은 지난해에 이어 올해 아시아태평양경제협력체(APEC) 정상회의에서도 김 위원장과의 만남... ",
-        "pubDate": "Thu, 10 Dec 2026 17:36:00 +0900",
-        "formatted_date": "12월 10일, 17시 36분",
-        "ai_summary": "(원문) (사진=연합뉴스) 도널드 트럼프 미국 대통령의 잇단 러브콜에도 북한의 무력도발이 이틀째 이어졌습니다.... 트럼프 대통령은 지난해에 이어 올해 ..."
-      },
-      {
-        "title": "李, 내주 G20서 트럼프 만난다",
-        "originallink": "https://www.hankyung.com/article/2026121026771",
-        "link": "https://n.news.naver.com/mnews/article/015/0005364355?sid=100",
-        "description": "G20 정상회의 기간 도널드 트럼프 미국 대통령과의 한·미 정상회담 일정도 조율하고 있다. 송기호 국가안보실 3차장은 10일 브리핑을 통해 이 대통령의 미국·페루 순방 계획을 공지했다. 이 대통령은 13일 마이애미로... ",
-        "pubDate": "Thu, 10 Dec 2026 17:29:00 +0900",
-        "formatted_date": "12월 10일, 17시 29분",
-        "ai_summary": "(원문) G20 정상회의 기간 도널드 트럼프 미국 대통령과의 한·미 정상회담 일정도 조율하고 있다. 송기호 국가안보실 3차장은 10일 브리핑을 통해 이 ..."
-      },
-      {
-        "title": "트럼프·마르코스 대통령 얼굴 형상 태우는 시위대",
-        "originallink": "https://www.newsis.com/view/NISI20261210_0002316467",
-        "link": "https://n.news.naver.com/mnews/article/003/0014376385?sid=104",
-        "description": "국제 인권의 날인 10일(현지 시간) 필리핀 마닐라 말라카냥 대통령궁 인근에서 시위대가 페르디난드 마르코스 주니어(오른쪽) 필리핀 대통령, 도널드 트럼프 미국 대통령의 얼굴 형상과 미국 국기를 태우고 있다.... ",
-        "pubDate": "Thu, 10 Dec 2026 17:27:00 +0900",
-        "formatted_date": "12월 10일, 17시 27분",
-        "ai_summary": "(원문) 국제 인권의 날인 10일(현지 시간) 필리핀 마닐라 말라카냥 대통령궁 인근에서 시위대가 페르디난드 마르코스 주니어(오른쪽) 필리핀 대통령, 도널..."
       }
     ],
     "유가": [
       {
-        "title": "북극항로, 연료비 5.5% 절감…유가 안정시 21% 절감 기대",
-        "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449021",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449021",
-        "description": "적재율·유가 정상화 시 경제성 충분 북극항로 개요 이수호 해양수산부 북극항로추진본부장[출처... 해양수산부는 유가가 안정될 경우 경제성이 충분하다고 판단했다. 해수부는 10일 2천700TEU급 내빙 컨테이너선 '팬스타... ",
-        "pubDate": "Thu, 10 Dec 2026 17:02:00 +0900",
-        "formatted_date": "12월 10일, 17시 02분",
-        "ai_summary": "(원문) 적재율·유가 정상화 시 경제성 충분 북극항로 개요 이수호 해양수산부 북극항로추진본부장[출처... 해양수산부는 유가가 안정될 경우 경제성이 충분하..."
-      },
-      {
-        "title": "북극항로 운항, 연료비가 61%…해수부 &quot;유가 안정시 경제성 충분&quot;",
-        "originallink": "https://view.asiae.co.kr/article/2026121013163358115",
-        "link": "https://n.news.naver.com/mnews/article/277/0005854866?sid=101",
-        "description": "해양수산부는 중동전쟁 탓에 치솟은 유가가 평시 수준으로 낮아지면 북극항로를 통한 화물운송의... ◆연료비 비중이 61%…유가 안정시 비용 상쇄 가능= 팬스타 아크로호는 국제해사기구(IMO) 협약에 따라 중유 대신... ",
-        "pubDate": "Thu, 10 Dec 2026 17:00:00 +0900",
-        "formatted_date": "12월 10일, 17시 00분",
-        "ai_summary": "(원문) 해양수산부는 중동전쟁 탓에 치솟은 유가가 평시 수준으로 낮아지면 북극항로를 통한 화물운송의... ◆연료비 비중이 61%…유가 안정시 비용 상쇄 ..."
+        "title": "북극항로, 유가·화물 선결 과제",
+        "originallink": "https://www.busan.com/view/busan/view.php?code=2026121018225769581",
+        "link": "https://n.news.naver.com/mnews/article/082/0001411333?sid=101",
+        "description": "통상 두 유종의 가격 차이가 20~30% 수준인 점을 감안하면, 전쟁 등으로 인한 이례적인 유가 급등이 거리 단축에 따른 비용 절감 효과를 상당 부분 줄인 셈이다. 해수부는 유가 격차가 평시 수준으로 회복될 경우 수에즈... ",
+        "pubDate": "Thu, 10 Dec 2026 18:28:00 +0900",
+        "formatted_date": "12월 10일, 18시 28분",
+        "ai_summary": "(원문) 통상 두 유종의 가격 차이가 20~30% 수준인 점을 감안하면, 전쟁 등으로 인한 이례적인 유가 급등이 거리 단축에 따른 비용 절감 효과를 상당..."
       }
     ],
     "코스피": [
+      {
+        "title": "[채권-마감] 코스피 상승·강세 되돌림…10년 선물 20틱↓",
+        "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449043",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449043",
+        "description": "코스피는 1.71% 올랐다. 삼성전자와 SK하이닉스는 각각 2.5%, 3.2% 상승했다. 이형일 부총리 겸 재정경제부 장관은 증권시장안정펀드(증안펀드) 가동 준비를 차질 없이 진행할 것이라고 밝혔다. 그는 이날... ",
+        "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900",
+        "formatted_date": "12월 10일, 18시 58분",
+        "ai_summary": "(원문) 코스피는 1.71% 올랐다. 삼성전자와 SK하이닉스는 각각 2.5%, 3.2% 상승했다. 이형일 부총리 겸 재정경제부 장관은 증권시장안정펀드(증..."
+      },
+      {
+        "title": "‘정말 모르겠네’ 코스피 왜 오르는거야?…미국 고금리 악재였는데, “...",
+        "originallink": "https://biz.heraldcorp.com/article/10965640?ref=naver",
+        "link": "https://n.news.naver.com/mnews/article/016/0002735479?sid=101",
+        "description": "이날 한국거래소에 따르면 코스피 지수는 전장보다 163.35포인트(3.10%) 오른 5424.23으로 출발해 상승세를 유지하고 있다. 외국인과 기관 투자자가 각각 1131억원, 931억원 순매수 중이고 개인이 2184억원 순매도 중이다.... ",
+        "pubDate": "Thu, 10 Dec 2026 18:40:00 +0900",
+        "formatted_date": "12월 10일, 18시 40분",
+        "ai_summary": "(원문) 이날 한국거래소에 따르면 코스피 지수는 전장보다 163.35포인트(3.10%) 오른 5424.23으로 출발해 상승세를 유지하고 있다. 외국인과 ..."
+      },
+      {
+        "title": "&quot;오늘은 코스피 5400 넘나 했는데&quot;…외국인 돌아서자 또 밀렸다 [집중진...",
+        "originallink": "https://biz.sbs.co.kr/article_hub/20000351965?division=NAVER",
+        "link": "https://n.news.naver.com/mnews/article/374/0000548742?sid=101",
+        "description": "미 기준금리 인상에도 불구하고 미 반도체 훈풍에 상승하는 코스피 오후장 국내증시 흐름은 어떻습니까? Q. 연준은 12월 FOMC에서 0.25%포인트 금리 인상과 내년 두 차례 인상을 시사하며 워시 의장은 “동시다발적 긴축의... ",
+        "pubDate": "Thu, 10 Dec 2026 18:38:00 +0900",
+        "formatted_date": "12월 10일, 18시 38분",
+        "ai_summary": "(원문) 미 기준금리 인상에도 불구하고 미 반도체 훈풍에 상승하는 코스피 오후장 국내증시 흐름은 어떻습니까? Q. 연준은 12월 FOMC에서 0.25%포..."
+      },
+      {
+        "title": "코스피 1.7% 올라 5300선 회복…삼전닉스 2~3%대 상승",
+        "originallink": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269661",
+        "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269661",
+        "description": "화이트페이퍼, WHITEPAPER10일 서울 중구 하나은행 본점 딜링룸에 코스피와 코스닥 지수가 표시되고 있다. (사진=연합뉴스)  코스피 지수가 1.7% 오르며 5300선을 회복했다. 미국 연방공개시장위원회(FOMC) 결과가... ",
+        "pubDate": "Thu, 10 Dec 2026 18:32:00 +0900",
+        "formatted_date": "12월 10일, 18시 32분",
+        "ai_summary": "(원문) 화이트페이퍼, WHITEPAPER10일 서울 중구 하나은행 본점 딜링룸에 코스피와 코스닥 지수가 표시되고 있다. (사진=연합뉴스)  코스피 지수..."
+      },
+      {
+        "title": "코스피200 새내기 11개 종목 평균 17% 올랐다",
+        "originallink": "https://www.fnnews.com/news/202612101830098020",
+        "link": "https://n.news.naver.com/mnews/article/014/0005617563?sid=101",
+        "description": "오는 11일 코스피200과 코스닥150 정기변경을 앞두고 신규 편입 종목들의 수익률이 시장 평균을 크게 웃돈 것으로 나타났다. 정기변경 발표 이후 3주간 코스피200 신규 편입 종목은 평균 17%, 코스닥150 편입 종목은 33... ",
+        "pubDate": "Thu, 10 Dec 2026 18:31:00 +0900",
+        "formatted_date": "12월 10일, 18시 31분",
+        "ai_summary": "(원문) 오는 11일 코스피200과 코스닥150 정기변경을 앞두고 신규 편입 종목들의 수익률이 시장 평균을 크게 웃돈 것으로 나타났다. 정기변경 발표 이..."
+      },
+      {
+        "title": "매파 연준과 AI 훈풍…‘슈퍼 목요일’ 후 코스피 향방은",
+        "originallink": "https://www.sentv.co.kr/article/view/sentv202612100109",
+        "link": "https://www.sentv.co.kr/article/view/sentv202612100109",
+        "description": "iM증권은 외국인 매수세가 코스피200 선물과 반도체 대형주에 함께 들어오는지가 관건이라고 분석했습니다. 매수세가 소재·부품·장비주로 번질 가능성도 제시했습니다. 선물·옵션 동시만기와 10일 밤 발표되는... ",
+        "pubDate": "Thu, 10 Dec 2026 18:12:00 +0900",
+        "formatted_date": "12월 10일, 18시 12분",
+        "ai_summary": "(원문) iM증권은 외국인 매수세가 코스피200 선물과 반도체 대형주에 함께 들어오는지가 관건이라고 분석했습니다. 매수세가 소재·부품·장비주로 번질 가능..."
+      },
+      {
+        "title": "연준 추가 긴축 예고에도 원·달러 환율 1.3원 상승…코스피 5300선 회복",
+        "originallink": "https://www.betanews.net/article/view/beta202612100146",
+        "link": "https://www.betanews.net/article/view/beta202612100146",
+        "description": "이날 코스피는 반도체주 강세에 힘입어 전 거래일보다 90.21포인트(1.71%) 오른 5351.09에 마감하며 5300선을 회복했다. 다만 외국인 투자자들이 유가증권시장에서 3314억원을 순매도하면서 환율 하락을 제약했다.... ",
+        "pubDate": "Thu, 10 Dec 2026 18:10:00 +0900",
+        "formatted_date": "12월 10일, 18시 10분",
+        "ai_summary": "(원문) 이날 코스피는 반도체주 강세에 힘입어 전 거래일보다 90.21포인트(1.71%) 오른 5351.09에 마감하며 5300선을 회복했다. 다만 외국..."
+      },
+      {
+        "title": "'美 반도체 훈풍' 삼전·닉스가 끌었다…코스피 5300선 안착",
+        "originallink": "https://biz.sbs.co.kr/article_hub/20000352051?division=NAVER",
+        "link": "https://n.news.naver.com/mnews/article/374/0000548728?sid=101",
+        "description": "미국 기준금리를 둘러싼 불확실성 완화에 투자심리가 살아나면서 코스피가 5300선을 다시 회복했습니다.... 신성우 기자, 코스피가 하루 만에 5300선을 탈환했네요? [기자] 네, 코스피는 어제(9일)보다 1.71% 오른 5351선에... ",
+        "pubDate": "Thu, 10 Dec 2026 18:08:00 +0900",
+        "formatted_date": "12월 10일, 18시 08분",
+        "ai_summary": "(원문) 미국 기준금리를 둘러싼 불확실성 완화에 투자심리가 살아나면서 코스피가 5300선을 다시 회복했습니다.... 신성우 기자, 코스피가 하루 만에 5..."
+      },
+      {
+        "title": "코스피200 정기변경 D-1…장 막판 거래량 최대 70배 폭증",
+        "originallink": "https://www.etoday.co.kr/news/view/2659466",
+        "link": "https://www.etoday.co.kr/news/view/2659466",
+        "description": "이투데이=김가영 기자 | 코스피200 구성 종목 정기변경을 하루 앞두고 편입·편출 종목의 거래량이 장 마감 직전 폭발적으로 늘었다. 코스피200을 추종하는 상장지수펀드(ETF) 등 패시브 자금의 포트폴리오 조정... ",
+        "pubDate": "Thu, 10 Dec 2026 18:02:00 +0900",
+        "formatted_date": "12월 10일, 18시 02분",
+        "ai_summary": "(원문) 이투데이=김가영 기자 | 코스피200 구성 종목 정기변경을 하루 앞두고 편입·편출 종목의 거래량이 장 마감 직전 폭발적으로 늘었다. 코스피200..."
+      },
       {
         "title": "코스피, 대내외 변수 넘었다...1%대 상승 속 5350선 마감",
         "originallink": "https://futurechosun.com/?p=169316",
@@ -602,89 +674,8 @@
         "pubDate": "Thu, 10 Dec 2026 17:56:00 +0900",
         "formatted_date": "12월 10일, 17시 56분",
         "ai_summary": "(원문) 코스피가 10일 여러 시장 이슈를 딛고 5350선을 되찾았다. 미국 연방공개시장위원회(FOMC) 정례회의와... 10일 코스피 지수가 전 거래일..."
-      },
-      {
-        "title": "코스피, '빅 이벤트' 고비 넘겼다...&quot;이제는 물가와 수급&quot;",
-        "originallink": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100156&t=NNv",
-        "link": "https://n.news.naver.com/mnews/article/215/0001275781?sid=101",
-        "description": "코스피가 미국발 대형 이벤트를 소화하고 상승 마감했습니다. 다음 변수는 오늘 밤 발표되는 미국... &lt;기자&gt; 코스피는 선물·옵션 동시 만기일인 오늘, 마감 동시호가를 거치며 상승폭을 17포인트가량 반납했지만 1.71... ",
-        "pubDate": "Thu, 10 Dec 2026 17:56:00 +0900",
-        "formatted_date": "12월 10일, 17시 56분",
-        "ai_summary": "(원문) 코스피가 미국발 대형 이벤트를 소화하고 상승 마감했습니다. 다음 변수는 오늘 밤 발표되는 미국... &lt;기자&gt; 코스피는 선물·옵션 동시..."
-      },
-      {
-        "title": "[마감 시황] 코스피, 전날 대비 1.71% 오른 5,351.09 마감…코스닥도 733...",
-        "originallink": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283448",
-        "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283448",
-        "description": "출발했던 코스피는 장중 차익실현 매물과 선물·옵션 동시 만기일 수급 경계감 속에 등락을 거듭했으나, 전 거래일 대비 오름폭을 지키며 5,350선에서 거래를 마쳤다. 한국거래소에 따르면 이날 코스피 지수는 전... ",
-        "pubDate": "Thu, 10 Dec 2026 17:46:00 +0900",
-        "formatted_date": "12월 10일, 17시 46분",
-        "ai_summary": "(원문) 출발했던 코스피는 장중 차익실현 매물과 선물·옵션 동시 만기일 수급 경계감 속에 등락을 거듭했으나, 전 거래일 대비 오름폭을 지키며 5,350선..."
-      },
-      {
-        "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-        "originallink": "https://www.hankyung.com/article/2026121027131",
-        "link": "https://n.news.naver.com/mnews/article/015/0005364377?sid=101",
-        "description": "이날 코스피지수는 1.71% 오른 5351.09에 마감했다. 간밤 대형 이벤트가 연달아 마무리되면서 불확실성이 줄었다는 평가다. 9일(현지시간) Fed는 12월 연방공개시장위원회(FOMC) 정례회의에서 만장일치로 기준금리를 0.25... ",
-        "pubDate": "Thu, 10 Dec 2026 17:42:00 +0900",
-        "formatted_date": "12월 10일, 17시 42분",
-        "ai_summary": "(원문) 이날 코스피지수는 1.71% 오른 5351.09에 마감했다. 간밤 대형 이벤트가 연달아 마무리되면서 불확실성이 줄었다는 평가다. 9일(현지시간)..."
-      },
-      {
-        "title": "국고채 금리 대체로 상승…미 FOMC·코스피 상승 소화",
-        "originallink": "https://biz.sbs.co.kr/article_hub/20000352045?division=NAVER",
-        "link": "https://n.news.naver.com/mnews/article/374/0000548722?sid=101",
-        "description": "인상을 부추기는 분위기 속에서 한국은행의 추가 인상도 기정사실로 본다&quot;고 말했습니다. 이날 국내 증시도 상승세를 나타내며 금리 상승 압력으로 작용했습니다. 코스피 지수는 1.7%, 코스닥은 1.3% 상승했습니다.",
-        "pubDate": "Thu, 10 Dec 2026 17:40:00 +0900",
-        "formatted_date": "12월 10일, 17시 40분",
-        "ai_summary": "(원문) 인상을 부추기는 분위기 속에서 한국은행의 추가 인상도 기정사실로 본다&quot;고 말했습니다. 이날 국내 증시도 상승세를 나타내며 금리 상승 압..."
-      },
-      {
-        "title": "[증시 인싸잇] 美 반도체 훈풍에 코스피 반등... 장 중 5440 돌파",
-        "originallink": "https://www.mediawatch.kr/news/article.html?no=262100",
-        "link": "https://www.mediawatch.kr/news/article.html?no=262100",
-        "description": "삼성전자·SK하이닉스 동반 강세…코스피 1.71% 상승 기관 1986억 원 순매수... 외국인·개인은 동반 매도... 코스피는 장 초반 3% 넘게 급등하며 5440선을 돌파했지만, 외국인이 순매도로 전환하고 미국의 11월... ",
-        "pubDate": "Thu, 10 Dec 2026 17:40:00 +0900",
-        "formatted_date": "12월 10일, 17시 40분",
-        "ai_summary": "(원문) 삼성전자·SK하이닉스 동반 강세…코스피 1.71% 상승 기관 1986억 원 순매수... 외국인·개인은 동반 매도... 코스피는 장 초반 3% 넘..."
-      },
-      {
-        "title": "美 긴축 불확실성 완화·반도체주 강세…코스피 5300선 회복",
-        "originallink": "https://news.mtn.co.kr/article/2026121015500087206",
-        "link": "https://news.mtn.co.kr/article/2026121015500087206",
-        "description": "국내 증시가 미국 통화정책을 둘러싼 불확실성 완화와 반도체주 강세에 힘입어 일제히 상승 마감했습니다.오늘(10일) 한국거래소에 따르면 코스피는 어제보다 1.71% 오른 5351.09에 거래를 마쳤습니다.... ",
-        "pubDate": "Thu, 10 Dec 2026 17:34:00 +0900",
-        "formatted_date": "12월 10일, 17시 34분",
-        "ai_summary": "(원문) 국내 증시가 미국 통화정책을 둘러싼 불확실성 완화와 반도체주 강세에 힘입어 일제히 상승 마감했습니다.오늘(10일) 한국거래소에 따르면 코스피는 ..."
-      },
-      {
-        "title": "코스피, 반도체株 강세에 5,350선 '회복'…원·달러 환율은 소폭 상승",
-        "originallink": "https://www.youthdaily.co.kr/news/article.html?no=231064",
-        "link": "https://www.youthdaily.co.kr/news/article.html?no=231064",
-        "description": "코스피, 1.71% 상승 마감 외국인 5거래일 연속 순매도…기관·기타법인 매수 원·달러 환율 1천321.2원…저가 매수에 상승 전환 【 청년일보 】 미국 반도체주 강세에 힘입어 국내 증시가 상승 마감했다. 코스피는... ",
-        "pubDate": "Thu, 10 Dec 2026 17:32:00 +0900",
-        "formatted_date": "12월 10일, 17시 32분",
-        "ai_summary": "(원문) 코스피, 1.71% 상승 마감 외국인 5거래일 연속 순매도…기관·기타법인 매수 원·달러 환율 1천321.2원…저가 매수에 상승 전환 【 청년일보..."
-      },
-      {
-        "title": "[증시 오늘] 코스피 1.71% 올라 5350선 마감",
-        "originallink": "https://www.bigtanews.co.kr/article/view/big202612100021",
-        "link": "https://www.bigtanews.co.kr/article/view/big202612100021",
-        "description": "빅터뉴스 이재영 기자 미국 반도체주가 선전 소식에 코스피가 1.71% 오른 5,351.09, 코스닥은 1.26% 오른 733.78에 장을 마쳤다. 10일 한국거래소(KRX)에 따르면 코스피는 전 거래일보다 90.21포인트(1.71%) 상승한 5... ",
-        "pubDate": "Thu, 10 Dec 2026 17:28:00 +0900",
-        "formatted_date": "12월 10일, 17시 28분",
-        "ai_summary": "(원문) 빅터뉴스 이재영 기자 미국 반도체주가 선전 소식에 코스피가 1.71% 오른 5,351.09, 코스닥은 1.26% 오른 733.78에 장을 마쳤다..."
-      },
-      {
-        "title": "투명경영 빛낸 코스피 상장사 5곳 어디",
-        "originallink": "http://www.00news.co.kr/news/articleView.html?idxno=108772",
-        "link": "http://www.00news.co.kr/news/articleView.html?idxno=108772",
-        "description": "공공뉴스=정진영 기자 기업지배구조보고서 공시 의무가 모든 코스피 상장사로 확대된 첫해, 지배구조... 기업지배구조보고서 공시는 코스피 상장사의 자산 규모에 따라 단계적으로 의무화됐다. 2019년 자산 2조원 이상... ",
-        "pubDate": "Thu, 10 Dec 2026 17:26:00 +0900",
-        "formatted_date": "12월 10일, 17시 26분",
-        "ai_summary": "(원문) 공공뉴스=정진영 기자 기업지배구조보고서 공시 의무가 모든 코스피 상장사로 확대된 첫해, 지배구조... 기업지배구조보고서 공시는 코스피 상장사의 ..."
       }
     ]
   },
-  "last_updated": "2026-12-10 18:00:27"
+  "last_updated": "2026-12-10 19:00:18"
 }
