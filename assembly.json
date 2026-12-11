@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 11:19:05",
+  "last_updated": "2026-12-11 12:03:57",
   "schedules": [
     {
       "date": "2026-12-23",
@@ -44,18 +44,18 @@
     {
       "date": "2026-12-16",
       "time": "10:00",
-      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
-      "committee": "",
-      "location": "의원회관 신관 제2세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "10:00",
       "title": "제12차 전력수급기본계획, 정부안은 왜 늦어지나 기후에너지환경부의 원전정책 진단",
       "committee": "",
       "location": "의원회관 신관 제3세미나실",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:00",
+      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
+      "committee": "",
+      "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-14",
@@ -90,6 +90,14 @@
       "type": "session"
     },
     {
+      "date": "2026-12-11",
+      "time": "00:00",
+      "title": "제440회국회(임시회) 제2차 전체회의",
+      "committee": "행정안전위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
       "date": "2026-12-10",
       "time": "본회의 산회 직후",
       "title": "제440회국회(임시회) 제1차 전체회의",
@@ -101,7 +109,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
@@ -109,7 +117,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "행정안전위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -172,6 +180,14 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
+      "title": "제439회국회(정기회) 제16차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "10:00",
       "title": "대한민국 섬유패션산업의 새로운 도약 섬유패션산업 특별법 제정을 위한 국회간담회",
       "committee": "",
       "location": "의원회관 제6간담회의실(209호)",
@@ -184,14 +200,6 @@
       "committee": "",
       "location": "의원회관 제4간담회의실(204호)",
       "type": "gihyu"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "10:00",
-      "title": "제439회국회(정기회) 제16차 전체회의",
-      "committee": "법제사법위원회",
-      "location": null,
-      "type": "session"
     },
     {
       "date": "2026-12-07",
@@ -340,16 +348,16 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "행정안전위원회",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "성평등가족위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "성평등가족위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
