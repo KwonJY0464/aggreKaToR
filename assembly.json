@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 12:03:57",
+  "last_updated": "2026-12-12 12:20:12",
   "schedules": [
     {
       "date": "2026-12-23",
@@ -20,14 +20,6 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
-      "committee": "",
-      "location": "의원회관 신관 제1세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
       "title": "지속가능한 수산업을 위한 외국인근로자 제도개선 정책토론회",
       "committee": "",
       "location": "의원회관 제4간담회의실(204호)",
@@ -39,6 +31,14 @@
       "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
       "committee": "",
       "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
+      "committee": "",
+      "location": "의원회관 신관 제1세미나실",
       "type": "sanja"
     },
     {
@@ -77,7 +77,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "정보위원회",
       "location": null,
       "type": "session"
     },
@@ -85,7 +85,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "정보위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -109,7 +109,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "행정안전위원회",
+      "committee": "농림축산식품해양수산위원회",
       "location": null,
       "type": "session"
     },
@@ -125,7 +125,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "농림축산식품해양수산위원회",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
@@ -180,10 +180,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제16차 전체회의",
-      "committee": "법제사법위원회",
-      "location": null,
-      "type": "session"
+      "title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
+      "committee": "",
+      "location": "의원회관 제4간담회의실(204호)",
+      "type": "gihyu"
     },
     {
       "date": "2026-12-08",
@@ -196,10 +196,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
-      "committee": "",
-      "location": "의원회관 제4간담회의실(204호)",
-      "type": "gihyu"
+      "title": "제439회국회(정기회) 제16차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-07",
@@ -348,14 +348,6 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "성평등가족위원회",
-      "location": null,
-      "type": "session"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "10:00",
       "title": "제439회국회(정기회) 제13차 전체회의",
       "committee": "행정안전위원회",
       "location": null,
@@ -366,6 +358,14 @@
       "time": "10:00",
       "title": "제439회국회(정기회) 제10차 전체회의",
       "committee": "문화체육관광위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "10:00",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "성평등가족위원회",
       "location": null,
       "type": "session"
     },
