@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 09:46:02",
+  "last_updated": "2026-12-19 02:16:14",
   "schedules": [
     {
       "date": "2026-12-24",
@@ -52,6 +52,14 @@
     {
       "date": "2026-12-21",
       "time": "14:00",
+      "title": "도심 뿌리산업의 미래와 지역발전 간담회",
+      "committee": "",
+      "location": "의원회관 신관 제3세미나실",
+      "type": "sanja"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "14:00",
       "title": "제440회국회(임시회) 제3차 전체회의",
       "committee": "국방위원회",
       "location": null,
@@ -59,10 +67,26 @@
     },
     {
       "date": "2026-12-21",
-      "time": "14:00",
-      "title": "도심 뿌리산업의 미래와 지역발전 간담회",
+      "time": "10:00",
+      "title": "제440회국회(임시회) 제1차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "14:20",
+      "title": "공공기관의 운영에 관한 법률 일부개정법률안 발의 및 한국환경공단 경영진 규탄 기자회견",
       "committee": "",
-      "location": "의원회관 신관 제3세미나실",
+      "location": null,
+      "type": "gihyu"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "10:38",
+      "title": "광해산업 이권 카르텔 의혹 진상규명 촉구 기자회견",
+      "committee": "",
+      "location": null,
       "type": "sanja"
     },
     {
@@ -80,6 +104,14 @@
       "committee": "국방위원회",
       "location": null,
       "type": "session"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
+      "committee": "",
+      "location": "의원회관 신관 제1세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-16",
@@ -107,11 +139,11 @@
     },
     {
       "date": "2026-12-16",
-      "time": "14:00",
-      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
+      "time": "10:00",
+      "title": "제12차 전력수급기본계획, 정부안은 왜 늦어지나 기후에너지환경부의 원전정책 진단",
       "committee": "",
-      "location": "의원회관 신관 제1세미나실",
-      "type": "sanja"
+      "location": "의원회관 신관 제3세미나실",
+      "type": "gihyu"
     },
     {
       "date": "2026-12-16",
@@ -120,14 +152,6 @@
       "committee": "",
       "location": "의원회관 신관 제2세미나실",
       "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "10:00",
-      "title": "제12차 전력수급기본계획, 정부안은 왜 늦어지나 기후에너지환경부의 원전정책 진단",
-      "committee": "",
-      "location": "의원회관 신관 제3세미나실",
-      "type": "gihyu"
     },
     {
       "date": "2026-12-16",
@@ -149,7 +173,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -157,7 +181,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -173,7 +197,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "정보위원회",
       "location": null,
       "type": "session"
     },
@@ -181,7 +205,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "정보위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -205,7 +229,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "농림축산식품해양수산위원회",
       "location": null,
       "type": "session"
     },
@@ -213,7 +237,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "농림축산식품해양수산위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -276,10 +300,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제16차 전체회의",
-      "committee": "법제사법위원회",
-      "location": null,
-      "type": "session"
+      "title": "대한민국 섬유패션산업의 새로운 도약 섬유패션산업 특별법 제정을 위한 국회간담회",
+      "committee": "",
+      "location": "의원회관 제6간담회의실(209호)",
+      "type": "sanja"
     },
     {
       "date": "2026-12-08",
@@ -292,10 +316,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "대한민국 섬유패션산업의 새로운 도약 섬유패션산업 특별법 제정을 위한 국회간담회",
-      "committee": "",
-      "location": "의원회관 제6간담회의실(209호)",
-      "type": "sanja"
+      "title": "제439회국회(정기회) 제16차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-07",
@@ -388,16 +412,16 @@
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "정무위원회",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "외교통일위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "정무위원회",
       "location": null,
       "type": "session"
     },
