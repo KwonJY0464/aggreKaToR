@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 15:03:04",
+  "last_updated": "2026-12-23 03:22:01",
   "schedules": [
     {
       "date": "2026-12-30",
@@ -8,6 +8,14 @@
       "committee": "",
       "location": "의원회관 제2간담회의실(202호)",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "title": "게임산업의 미래, 현장의 목소리를 듣겠습니다!",
+      "committee": "",
+      "location": "의원회관 제4간담회의실(204호)",
+      "type": "sanja"
     },
     {
       "date": "2026-12-24",
@@ -140,14 +148,6 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "난치성 고혈압 치료 환경 개선을 위한 정책 토론회",
-      "committee": "",
-      "location": "의원회관 제9간담회의실(212호)",
-      "type": "gihyu"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
       "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
       "committee": "",
       "location": "의원회관 신관 제1세미나실",
@@ -155,11 +155,11 @@
     },
     {
       "date": "2026-12-16",
-      "time": "10:00",
-      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
+      "time": "14:00",
+      "title": "난치성 고혈압 치료 환경 개선을 위한 정책 토론회",
       "committee": "",
-      "location": "의원회관 신관 제2세미나실",
-      "type": "sanja"
+      "location": "의원회관 제9간담회의실(212호)",
+      "type": "gihyu"
     },
     {
       "date": "2026-12-16",
@@ -168,6 +168,14 @@
       "committee": "",
       "location": "의원회관 신관 제3세미나실",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:00",
+      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
+      "committee": "",
+      "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-16",
@@ -189,7 +197,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -197,7 +205,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -253,7 +261,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "행정안전위원회",
+      "committee": "농림축산식품해양수산위원회",
       "location": null,
       "type": "session"
     },
@@ -261,7 +269,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "농림축산식품해양수산위원회",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
@@ -316,10 +324,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
-      "committee": "",
-      "location": "의원회관 제4간담회의실(204호)",
-      "type": "gihyu"
+      "title": "제439회국회(정기회) 제16차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-08",
@@ -332,10 +340,10 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제16차 전체회의",
-      "committee": "법제사법위원회",
-      "location": null,
-      "type": "session"
+      "title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
+      "committee": "",
+      "location": "의원회관 제4간담회의실(204호)",
+      "type": "gihyu"
     },
     {
       "date": "2026-12-07",
@@ -484,6 +492,14 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "행정안전위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "10:00",
       "title": "제439회국회(정기회) 제6차 전체회의",
       "committee": "성평등가족위원회",
       "location": null,
@@ -494,14 +510,6 @@
       "time": "10:00",
       "title": "제439회국회(정기회) 제10차 전체회의",
       "committee": "문화체육관광위원회",
-      "location": null,
-      "type": "session"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
