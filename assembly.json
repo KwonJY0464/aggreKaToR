@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 11:44:18",
+  "last_updated": "2026-12-29 04:40:42",
   "schedules": [
     {
       "date": "2026-12-30",
@@ -32,6 +32,14 @@
       "committee": "과학기술정보방송통신위원회",
       "location": null,
       "type": "session"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:41",
+      "title": "K-국민배당 지역화폐 조기 집행을 통한 반도체 초과세수의 전 국민 배분과 소상공인 소득 증대 촉구 기자회견",
+      "committee": "",
+      "location": null,
+      "type": "sanja"
     },
     {
       "date": "2026-12-24",
@@ -84,18 +92,18 @@
     {
       "date": "2026-12-21",
       "time": "14:00",
-      "title": "도심 뿌리산업의 미래와 지역발전 간담회",
-      "committee": "",
-      "location": "의원회관 신관 제3세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-21",
-      "time": "14:00",
       "title": "제440회국회(임시회) 제3차 전체회의",
       "committee": "국방위원회",
       "location": null,
       "type": "session"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "14:00",
+      "title": "도심 뿌리산업의 미래와 지역발전 간담회",
+      "committee": "",
+      "location": "의원회관 신관 제3세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-21",
@@ -148,22 +156,6 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "지속가능한 수산업을 위한 외국인근로자 제도개선 정책토론회",
-      "committee": "",
-      "location": "의원회관 제4간담회의실(204호)",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
-      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
-      "committee": "",
-      "location": "의원회관 신관 제2세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
       "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
       "committee": "",
       "location": "의원회관 신관 제1세미나실",
@@ -176,6 +168,22 @@
       "committee": "",
       "location": "의원회관 제9간담회의실(212호)",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
+      "committee": "",
+      "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "지속가능한 수산업을 위한 외국인근로자 제도개선 정책토론회",
+      "committee": "",
+      "location": "의원회관 제4간담회의실(204호)",
+      "type": "sanja"
     },
     {
       "date": "2026-12-16",
@@ -213,7 +221,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -221,7 +229,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -237,7 +245,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "정보위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -245,7 +253,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "정보위원회",
       "location": null,
       "type": "session"
     },
@@ -340,14 +348,6 @@
     {
       "date": "2026-12-08",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제16차 전체회의",
-      "committee": "법제사법위원회",
-      "location": null,
-      "type": "session"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "10:00",
       "title": "재생에너지 이익공유제의 현주소와 과제 국회토론회",
       "committee": "",
       "location": "의원회관 제4간담회의실(204호)",
@@ -360,6 +360,14 @@
       "committee": "",
       "location": "의원회관 제6간담회의실(209호)",
       "type": "sanja"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "10:00",
+      "title": "제439회국회(정기회) 제16차 전체회의",
+      "committee": "법제사법위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-07",
@@ -412,18 +420,18 @@
     {
       "date": "2026-12-07",
       "time": "10:00",
-      "title": "금융 마이데이터 산업 발전을 위한 제도개선 토론회",
-      "committee": "",
-      "location": "의원회관 제9간담회의실(212호)",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:00",
       "title": "제439회국회(정기회) 제2차 기후에너지환경법안심사소위원회",
       "committee": "기후에너지환경노동위원회",
       "location": null,
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "10:00",
+      "title": "금융 마이데이터 산업 발전을 위한 제도개선 토론회",
+      "committee": "",
+      "location": "의원회관 제9간담회의실(212호)",
+      "type": "sanja"
     },
     {
       "date": "2026-12-03",
@@ -452,16 +460,16 @@
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "외교통일위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "정무위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "정무위원회",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -516,16 +524,16 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제10차 전체회의",
-      "committee": "문화체육관광위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "행정안전위원회",
+      "title": "제439회국회(정기회) 제10차 전체회의",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
