@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-30 03:33:09",
+  "last_updated": "2026-12-30 15:16:01",
   "schedules": [
+    {
+      "date": "2027-01-07",
+      "time": "10:00",
+      "title": "제440회국회(임시회) 제3차 전체회의",
+      "committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
+      "location": null,
+      "type": "session"
+    },
     {
       "date": "2027-01-06",
       "time": "14:00",
@@ -8,6 +16,14 @@
       "committee": "",
       "location": "의원회관 제2간담회의실(202호)",
       "type": "gihyu"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "10:00",
+      "title": "제440회국회(임시회) 제2차 전체회의",
+      "committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-30",
@@ -36,18 +52,18 @@
     {
       "date": "2026-12-29",
       "time": "10:00",
-      "title": "게임산업의 미래, 현장의 목소리를 듣겠습니다!",
-      "committee": "",
-      "location": "의원회관 제4간담회의실(204호)",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
       "committee": "과학기술정보방송통신위원회",
       "location": null,
       "type": "session"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "title": "게임산업의 미래, 현장의 목소리를 듣겠습니다!",
+      "committee": "",
+      "location": "의원회관 제4간담회의실(204호)",
+      "type": "sanja"
     },
     {
       "date": "2026-12-28",
@@ -124,16 +140,16 @@
     {
       "date": "2026-12-21",
       "time": "10:00",
-      "title": "제440회국회(임시회) 제4차 전체회의",
-      "committee": "행정안전위원회",
+      "title": "제440회국회(임시회) 제1차 전체회의",
+      "committee": "법제사법위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-21",
       "time": "10:00",
-      "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "법제사법위원회",
+      "title": "제440회국회(임시회) 제4차 전체회의",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
@@ -172,25 +188,9 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
-      "committee": "",
-      "location": "의원회관 신관 제2세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
       "title": "지속가능한 수산업을 위한 외국인근로자 제도개선 정책토론회",
       "committee": "",
       "location": "의원회관 제4간담회의실(204호)",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
-      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
-      "committee": "",
-      "location": "의원회관 신관 제1세미나실",
       "type": "sanja"
     },
     {
@@ -203,8 +203,16 @@
     },
     {
       "date": "2026-12-16",
-      "time": "10:00",
-      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
+      "time": "14:00",
+      "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
+      "committee": "",
+      "location": "의원회관 신관 제1세미나실",
+      "type": "sanja"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
       "committee": "",
       "location": "의원회관 신관 제2세미나실",
       "type": "sanja"
@@ -216,6 +224,14 @@
       "committee": "",
       "location": "의원회관 신관 제3세미나실",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:00",
+      "title": "항만장비 공급망과 산업경쟁력 확보 방안 토론회",
+      "committee": "",
+      "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-16",
@@ -293,14 +309,6 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "외교통일위원회",
-      "location": null,
-      "type": "session"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "10:00",
-      "title": "제440회국회(임시회) 제1차 전체회의",
       "committee": "행정안전위원회",
       "location": null,
       "type": "session"
@@ -310,6 +318,14 @@
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
       "committee": "농림축산식품해양수산위원회",
+      "location": null,
+      "type": "session"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "10:00",
+      "title": "제440회국회(임시회) 제1차 전체회의",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
