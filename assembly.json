@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-29 15:50:06",
+  "last_updated": "2026-12-30 03:33:09",
   "schedules": [
+    {
+      "date": "2027-01-06",
+      "time": "14:00",
+      "title": "재생에너지 이격거리 폐지",
+      "committee": "",
+      "location": "의원회관 제2간담회의실(202호)",
+      "type": "gihyu"
+    },
     {
       "date": "2026-12-30",
       "time": "14:00~16:20",
@@ -8,6 +16,14 @@
       "committee": "",
       "location": "의원회관 제2간담회의실(202호)",
       "type": "gihyu"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:00",
+      "title": "산업용 지역요금제 및 전력시장 지역가격제 관련 기자회견",
+      "committee": "",
+      "location": null,
+      "type": "sanja"
     },
     {
       "date": "2026-12-29",
@@ -108,16 +124,16 @@
     {
       "date": "2026-12-21",
       "time": "10:00",
-      "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "법제사법위원회",
+      "title": "제440회국회(임시회) 제4차 전체회의",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-21",
       "time": "10:00",
-      "title": "제440회국회(임시회) 제4차 전체회의",
-      "committee": "행정안전위원회",
+      "title": "제440회국회(임시회) 제1차 전체회의",
+      "committee": "법제사법위원회",
       "location": null,
       "type": "session"
     },
@@ -156,10 +172,10 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "난치성 고혈압 치료 환경 개선을 위한 정책 토론회",
+      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
       "committee": "",
-      "location": "의원회관 제9간담회의실(212호)",
-      "type": "gihyu"
+      "location": "의원회관 신관 제2세미나실",
+      "type": "sanja"
     },
     {
       "date": "2026-12-16",
@@ -172,14 +188,6 @@
     {
       "date": "2026-12-16",
       "time": "14:00",
-      "title": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
-      "committee": "",
-      "location": "의원회관 신관 제2세미나실",
-      "type": "sanja"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
       "title": "새로운 수급관리 체계와 쌀산업 발전 과제",
       "committee": "",
       "location": "의원회관 신관 제1세미나실",
@@ -187,10 +195,10 @@
     },
     {
       "date": "2026-12-16",
-      "time": "10:00",
-      "title": "제12차 전력수급기본계획, 정부안은 왜 늦어지나 기후에너지환경부의 원전정책 진단",
+      "time": "14:00",
+      "title": "난치성 고혈압 치료 환경 개선을 위한 정책 토론회",
       "committee": "",
-      "location": "의원회관 신관 제3세미나실",
+      "location": "의원회관 제9간담회의실(212호)",
       "type": "gihyu"
     },
     {
@@ -200,6 +208,14 @@
       "committee": "",
       "location": "의원회관 신관 제2세미나실",
       "type": "sanja"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:00",
+      "title": "제12차 전력수급기본계획, 정부안은 왜 늦어지나 기후에너지환경부의 원전정책 진단",
+      "committee": "",
+      "location": "의원회관 신관 제3세미나실",
+      "type": "gihyu"
     },
     {
       "date": "2026-12-16",
@@ -221,7 +237,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -229,7 +245,7 @@
       "date": "2026-12-14",
       "time": "10:00",
       "title": "제440회국회(임시회) 제2차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -245,7 +261,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "정보위원회",
+      "committee": "문화체육관광위원회",
       "location": null,
       "type": "session"
     },
@@ -253,7 +269,7 @@
       "date": "2026-12-11",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "문화체육관광위원회",
+      "committee": "정보위원회",
       "location": null,
       "type": "session"
     },
@@ -277,7 +293,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "농림축산식품해양수산위원회",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -293,7 +309,7 @@
       "date": "2026-12-10",
       "time": "10:00",
       "title": "제440회국회(임시회) 제1차 전체회의",
-      "committee": "외교통일위원회",
+      "committee": "농림축산식품해양수산위원회",
       "location": null,
       "type": "session"
     },
@@ -396,18 +412,18 @@
     {
       "date": "2026-12-07",
       "time": "14:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "국방위원회",
-      "location": null,
-      "type": "session"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "14:00",
       "title": "해상풍력 산업의 지속가능한 발전을 위한 정책 토론회",
       "committee": "",
       "location": "의원회관 제3간담회의실(203호)",
       "type": "sanja"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "14:00",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "국방위원회",
+      "location": null,
+      "type": "session"
     },
     {
       "date": "2026-12-07",
@@ -460,16 +476,16 @@
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "외교통일위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "정무위원회",
       "location": null,
       "type": "session"
     },
     {
       "date": "2026-12-03",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "정무위원회",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "외교통일위원회",
       "location": null,
       "type": "session"
     },
@@ -516,8 +532,8 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제13차 전체회의",
-      "committee": "행정안전위원회",
+      "title": "제439회국회(정기회) 제6차 전체회의",
+      "committee": "성평등가족위원회",
       "location": null,
       "type": "session"
     },
@@ -532,8 +548,8 @@
     {
       "date": "2026-12-02",
       "time": "10:00",
-      "title": "제439회국회(정기회) 제6차 전체회의",
-      "committee": "성평등가족위원회",
+      "title": "제439회국회(정기회) 제13차 전체회의",
+      "committee": "행정안전위원회",
       "location": null,
       "type": "session"
     },
